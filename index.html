@@ -4,7 +4,8 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#0a7a55">
-  <link rel="icon" href="IMG-20261206-WA4357.jpg">
+<link rel="manifest" href="./manifest.json">
+<link rel="apple-touch-icon" href="./icons/icon-192.png">
 <title>أذكاري | حصن المسلم</title>
 <style>
 :root{--green:#0a7a55;--green2:#145c45;--bg:#f6f1e7;--card:#fff;--text:#202522;--muted:#758078;--line:#e9e7df;--soft:#eaf3ed}
@@ -67,7 +68,7 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:25px 0 10px}
 </div>
 
 <section id="home" class="page active">
-<header><h1><img src="IMG-20261206-WA4357.jpg" style="width:90px;height:90px;border-radius:20px;object-fit:cover"> أذكاري</h1><p>حصن المسلم — اذكر ربك كل يوم</p></header>
+<header><h1>🌿 أذكاري</h1><p>حصن المسلم — اذكر ربك كل يوم</p></header>
 <div class="verse">
   <div class="quran">فَاذْكُرُونِي أَذْكُرْكُمْ وَاشْكُرُوا لِي وَلَا تَكْفُرُونِ</div>
   <small>سورة البقرة — الآية ١٥٢</small>
@@ -239,5 +240,8 @@ function checkNotifications(){
 }
 setInterval(checkNotifications,30000);
 </script>
+<script>
+if ("serviceWorker" in navigator) { window.addEventListener("load", () => { navigator.serviceWorker.register("./service-worker.js").catch(err => console.log("SW registration failed", err)); }); }
+</script>
 </body>
-                                                                                                                 </html>
+</html>
